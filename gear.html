@@ -42,7 +42,7 @@
       <p class="eyebrow">Armoury</p>
       <h1>Gear</h1>
       <p class="lead">Weapons, shields, armour sets, jewellery, potions and the crafts that improve them. Every item asks for a level and an attribute, and the finest ask for dedication to a skill tree.</p>
-      <div class="toc" style="margin-top: 22px;"><a href="#rarity">Rarity</a><a href="#weapons">Weapons</a><a href="#armour">Armour sets</a><a href="#accessories">Accessories</a><a href="#consumables">Potions and food</a><a href="#crafting">Crafting<span class="version-pill" data-version="0.1.6"></span></a><a href="#fusing">Fusing and alchemy</a></div>
+      <div class="toc" style="margin-top: 22px;"><a href="#rarity">Rarity</a><a href="#weapons">Weapons</a><a href="#armour">Armour sets</a><a href="#accessories">Accessories</a><a href="#spirits">Spirit Familiars<span class="version-pill" data-version="0.1.8"></span></a><a href="#consumables">Potions and food</a><a href="#crafting">Crafting<span class="version-pill" data-version="0.1.6"></span></a><a href="#fusing">Fusing and alchemy</a></div>
     </div>
   </section>
 
@@ -92,7 +92,7 @@
       <div class="section-head center reveal">
         <p class="eyebrow">Dress for the fight</p>
         <h2>Armour sets</h2>
-        <p class="lead">Armour comes in sets of up to five pieces: head, chest, arms, waist and legs. Heavy sets give more defence; every piece adds its own attribute bonuses. Click a piece to enlarge it.</p>
+        <p class="lead">Armour comes in sets of up to five pieces: head, chest, arms, waist and legs. Heavy sets give more defence; every piece adds its own attribute bonuses. Every set has been remade<span class="version-pill" data-version="0.1.8"></span> for the new character system, fitted piece by piece to the body. Click a piece to enlarge it.</p>
         <div class="divider"><span></span></div>
       </div>
       <h3 class="reveal" style="margin: 36px 0 16px;">Strength: heavy plate</h3>
@@ -150,7 +150,59 @@
     </div>
   </section>
 
-  <section class="section" id="consumables">
+  <section class="section" id="spirits">
+    <div class="container">
+      <div class="section-head center reveal">
+        <p class="eyebrow">Ultra rare</p>
+        <h2>Spirit Familiars <span class="version-pill" data-version="0.1.8"></span></h2>
+        <p class="lead">Wear a Spirit Gem in its own slot and a glowing spirit animal floats at your side, joining in on whatever you are fighting with a basic attack and a spell of its own. It grows stronger with you, monsters cannot touch it, and its kills count as yours for experience, loot and quests.</p>
+        <div class="divider"><span></span></div>
+      </div>
+      <div class="grid grid-4">
+        <article class="card figure-card reveal" data-realm="celestial">
+          <div class="portrait"><img src="assets/img/spirits/schrodinger.png" alt="Schrodinger, Spirit of Cunning" loading="lazy"></div>
+          <div class="card-body">
+            <div class="badges" style="justify-content: center;"><span class="badge">Lightning</span><img src="assets/img/icons/items/SpiritGemCunning.png" alt="" title="Spirit Gem of Cunning" style="width: 28px; height: 28px;" loading="lazy"></div>
+            <h3>Schrodinger</h3>
+            <p class="muted"><strong>Spirit of Cunning.</strong> A sly lightning cat. It pounces with static and chains lightning from monster to monster, sometimes stunning them.</p>
+          </div>
+        </article>
+        <article class="card figure-card reveal" data-realm="normal">
+          <div class="portrait"><img src="assets/img/spirits/bahmor.png" alt="Bahmor, Spirit of Strength" loading="lazy"></div>
+          <div class="card-body">
+            <div class="badges" style="justify-content: center;"><span class="badge">Earth</span><img src="assets/img/icons/items/SpiritGemStrength.png" alt="" title="Spirit Gem of Strength" style="width: 28px; height: 28px;" loading="lazy"></div>
+            <h3>Bahmor</h3>
+            <p class="muted"><strong>Spirit of Strength.</strong> A stout earth bunny that flicks pebbles and stomps down boulders, stunning everything they land on.</p>
+          </div>
+        </article>
+        <article class="card figure-card reveal" data-realm="celestial">
+          <div class="portrait"><img src="assets/img/spirits/velorea.png" alt="Velorea, Spirit of Intelligence" loading="lazy"></div>
+          <div class="card-body">
+            <div class="badges" style="justify-content: center;"><span class="badge">Holy light</span><img src="assets/img/icons/items/SpiritGemIntelligence.png" alt="" title="Spirit Gem of Intelligence" style="width: 28px; height: 28px;" loading="lazy"></div>
+            <h3>Velorea</h3>
+            <p class="muted"><strong>Spirit of Intelligence.</strong> A gentle eastern dragon of holy light, casting motes of radiance and bringing judgement down on a whole group.</p>
+          </div>
+        </article>
+        <article class="card figure-card reveal" data-realm="demon">
+          <div class="portrait"><img src="assets/img/spirits/forae.png" alt="Forae, Spirit of the Sun" loading="lazy"></div>
+          <div class="card-body">
+            <div class="badges" style="justify-content: center;"><span class="badge">Fire</span><img src="assets/img/icons/items/SpiritGemSun.png" alt="" title="Spirit Gem of the Sun" style="width: 28px; height: 28px;" loading="lazy"></div>
+            <h3>Forae</h3>
+            <p class="muted"><strong>Spirit of the Sun.</strong> A fiery fennec fox that spits embers and sets monsters burning with a flare of sunlight.</p>
+          </div>
+        </article>
+      </div>
+      <div class="callout reveal" style="margin-top: 32px;">
+        <span class="mark">霊</span>
+        <div>
+          <h4>How to find one</h4>
+          <p>Spirit Gems are Mythic and soulbound: any monster you defeat has the faintest chance of dropping one, a little better with Luck and inside the Rifts. Once found, a gem is yours for good. It can be kept in the bank, but never traded, auctioned, sold or fused. The advanced magic trees can also summon an ice, storm or fire dragon that takes your spirit's place for a while.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="consumables">
     <div class="container">
       <div class="section-head center reveal">
         <p class="eyebrow">Drink up</p>
@@ -167,7 +219,7 @@
     </div>
   </section>
 
-  <section class="section section-alt" id="crafting">
+  <section class="section" id="crafting">
     <div class="container">
       <div class="section-head center reveal">
         <p class="eyebrow">Make it yourself</p>
@@ -204,8 +256,8 @@
           <h3>Fusing</h3>
           <p>Fuse an item with a copy of itself to raise its <em>+</em> level. The first steps are safe; the higher you go, the lower the odds. Win or lose, the copy is consumed, so fuse spare drops, not treasures.</p>
           <h3 style="margin-top: 22px;">Skill tomes</h3>
-          <p class="muted">Tomes unlock skill trees or reset your choices, and the Axeman Tome<span class="version-pill" data-version="0.1.6"></span> is the newest of them. Garrick and Pell sell them, and monsters very rarely drop them.</p>
-          <div class="item-row"><img src="assets/img/icons/items/HeavyKnightTome.png" alt="Heavy Knight Tome" title="Heavy Knight Tome" loading="lazy"><img src="assets/img/icons/items/HolyTome.png" alt="Holy Tome" title="Holy Tome" loading="lazy"><img src="assets/img/icons/items/DrainingFangTome.png" alt="Draining Fang Tome" title="Draining Fang Tome" loading="lazy"><img src="assets/img/icons/items/AssassinTome.png" alt="Assassin Tome" title="Assassin Tome" loading="lazy"><img src="assets/img/icons/items/AxemanTome.png" alt="Axeman Tome" title="Axeman Tome" loading="lazy"><img src="assets/img/icons/items/LadyLuckTome.png" alt="Lady Luck Tome" title="Lady Luck Tome" loading="lazy"><img src="assets/img/icons/items/TomeOfForgetting.png" alt="Tome of Forgetting" title="Tome of Forgetting" loading="lazy"><img src="assets/img/icons/items/TomeOfRenewal.png" alt="Tome of Renewal" title="Tome of Renewal" loading="lazy"></div>
+          <p class="muted">Tomes unlock skill trees or reset your choices. The five newest<span class="version-pill" data-version="0.1.8"></span> open Reckless Inferno and the advanced magic trees. Garrick and Pell sell them, Meridian keeps the Defensive Arts at the Institute, and monsters very rarely drop them.</p>
+          <div class="item-row"><img src="assets/img/icons/items/HeavyKnightTome.png" alt="Heavy Knight Tome" title="Heavy Knight Tome" loading="lazy"><img src="assets/img/icons/items/HolyTome.png" alt="Holy Tome" title="Holy Tome" loading="lazy"><img src="assets/img/icons/items/DrainingFangTome.png" alt="Draining Fang Tome" title="Draining Fang Tome" loading="lazy"><img src="assets/img/icons/items/AssassinTome.png" alt="Assassin Tome" title="Assassin Tome" loading="lazy"><img src="assets/img/icons/items/AxemanTome.png" alt="Axeman Tome" title="Axeman Tome" loading="lazy"><img src="assets/img/icons/items/LadyLuckTome.png" alt="Lady Luck Tome" title="Lady Luck Tome" loading="lazy"><img src="assets/img/icons/items/RecklessInfernoTome.png" alt="Tome of Reckless Inferno" title="Tome of Reckless Inferno" loading="lazy"><img src="assets/img/icons/items/FrozenTundrasTome.png" alt="Tome of Frozen Tundras" title="Tome of Frozen Tundras" loading="lazy"><img src="assets/img/icons/items/FerociousStormsTome.png" alt="Tome of Ferocious Storms" title="Tome of Ferocious Storms" loading="lazy"><img src="assets/img/icons/items/BurningFurnaceTome.png" alt="Tome of Burning Furnace" title="Tome of Burning Furnace" loading="lazy"><img src="assets/img/icons/items/DefensiveArtsTome.png" alt="Tome of the Defensive Arts" title="Tome of the Defensive Arts" loading="lazy"><img src="assets/img/icons/items/TomeOfForgetting.png" alt="Tome of Forgetting" title="Tome of Forgetting" loading="lazy"><img src="assets/img/icons/items/TomeOfRenewal.png" alt="Tome of Renewal" title="Tome of Renewal" loading="lazy"></div>
         </div>
       </div>
     </div>

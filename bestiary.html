@@ -43,7 +43,7 @@
       <h1>Bestiary</h1>
       <p class="lead">The Rifts have filled Vraethon's monsters with mana they were never meant to carry. Learn how each one behaves before you raise your blade.</p>
       <div class="toc" style="margin-top: 22px;">
-        <a href="#temperament">Temperaments</a><a href="#bosses">Bosses</a><a href="#codex">All monsters</a><a href="#rift">Rift monsters</a><a href="#goblins">Goblin Warrens<span class="version-pill" data-version="0.1.6"></span></a><a href="#sea">Sea monsters<span class="version-pill" data-version="0.1.7"></span></a><a href="#tips">Combat tips</a>
+        <a href="#temperament">Temperaments</a><a href="#bosses">Bosses</a><a href="#codex">All monsters</a><a href="#rift">Rift monsters</a><a href="#goblins">Goblin Warrens<span class="version-pill" data-version="0.1.6"></span></a><a href="#sea">Sea monsters<span class="version-pill" data-version="0.1.7"></span></a><a href="#kraken">The Locker<span class="version-pill" data-version="0.1.8"></span></a><a href="#tips">Combat tips</a>
       </div>
     </div>
   </section>
@@ -127,6 +127,23 @@
           <p style="margin-top: 16px;"><strong>Rewards:</strong> a guaranteed haul of high-rarity loot, rare crafting materials, and the key to the exit portal.</p>
         </div>
       </article>
+      <article class="boss reveal" id="kraken" data-realm="demon">
+        <div class="art" style="background-image: linear-gradient(90deg, transparent 60%, var(--panel-solid)), url('assets/img/world/the-locker.jpg'), linear-gradient(160deg, #0b2a2a, #070414); background-size: cover; background-position: 47% top;">
+        </div>
+        <div class="info">
+          <div class="badges"><span class="badge demon">Rift boss</span><span class="badge">Lv 50</span><span class="badge">The Locker</span></div>
+          <h3 style="font-size: 1.8rem;">The Kraken <span class="version-pill" data-version="0.1.8"></span></h3>
+          <div class="hpbar" aria-hidden="true"><span></span></div>
+          <p>The lord of the Locker waits in a flooded cavern at the bottom of the rift, behind a wall of fallen rock. Every blow it lands fouls you with poisoned water that builds the longer you stay in its reach, so bring a Cleanse and a healer.</p>
+          <ul class="phases">
+            <li style="--c: var(--normal);"><span class="ph">Phase 1</span><span>Quick, heavy tentacle blows: a sweep, a cleave and a slam that lands in a line. Stand far back and it inks you instead.</span></li>
+            <li style="--c: var(--gold);"><span class="ph">Phase 2</span><span>It starts <strong>grabbing</strong> players from the front line, lifting them high and hurling them across the cavern. Watch the ring at your feet and step out of it.</span></li>
+            <li style="--c: var(--crimson);"><span class="ph">Phase 3</span><span>It grows stronger, spins the whole arena into a <strong>whirlpool</strong>, drags everyone in and smashes the water around it. Crowd it and it dives, surfacing on the far side.</span></li>
+            <li style="--c: var(--demon);"><span class="ph">Phase 4</span><span>Stronger still. No more dives: it hunts the thickest crowd and grabs far more often. Spread out and finish it.</span></li>
+          </ul>
+          <p style="margin-top: 16px;"><strong>Rewards:</strong> a guaranteed haul of high-rarity loot, rare crafting materials, and the key to the exit portal.</p>
+        </div>
+      </article>
     </div>
   </section>
 
@@ -145,6 +162,7 @@
           <button class="chip" data-group="zone" data-value="rift" aria-pressed="false">AntiForest Rift</button>
           <button class="chip" data-group="zone" data-value="warrens" aria-pressed="false">Goblin Warrens<span class="version-pill" data-version="0.1.6"></span></button>
           <button class="chip" data-group="zone" data-value="sea" aria-pressed="false">Southern coast<span class="version-pill" data-version="0.1.7"></span></button>
+          <button class="chip" data-group="zone" data-value="locker" aria-pressed="false">The Locker<span class="version-pill" data-version="0.1.8"></span></button>
         </div>
         <div class="filter-group"><span>Temperament</span>
           <button class="chip" data-group="mode" data-value="all" aria-pressed="true">All</button>
@@ -452,6 +470,36 @@
             <p class="muted">The strongest thing on the coast and one of the toughest on Vraethon. Bring friends.</p>
             <ul class="attacks"><li><b>Tentacle Lash</b>, a wide sweep that knocks you back</li><li><b>Whirlpool</b>, a swirl around it that throws everyone back</li><li><b>Ink Barrage</b>, several ink blobs on and around you</li></ul>
             <div class="meta"><span><b>Found:</b> the far west of the south coast</span><span><b>Drops:</b> Octopus Ink, Sea Pearl, coins, crafting materials, recipe books, gear</span></div>
+          </div>
+        </article>
+        <article class="card monster reveal" data-zone="locker" data-mode="threatening">
+          <div class="portrait" data-glyph="蛸"><span class="lvl">Lv 42</span><img src="assets/img/monsters/dark-octopus.png" alt="Dark Octopus" loading="lazy"></div>
+          <div class="card-body" style="display: flex; flex-direction: column;">
+            <div class="badges"><span class="badge crimson">Threatening</span><span class="badge demon">Elite</span><span class="threat" role="img" aria-label="Threat 5 of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></div>
+            <h3>Dark Octopus <span class="version-pill" data-version="0.1.8"></span></h3>
+            <p class="muted">A darker, tougher cousin of the coast's octopus that guards the first chambers of the Locker.</p>
+            <ul class="attacks"><li><b>Tentacle Slap</b></li><li><b>Ink Shot</b>, a ranged blob of ink</li></ul>
+            <div class="meta"><span><b>Found:</b> every chamber of the Locker</span><span><b>Drops:</b> Octopus Ink, coins, crafting materials, gear</span></div>
+          </div>
+        </article>
+        <article class="card monster reveal" data-zone="locker" data-mode="threatening">
+          <div class="portrait" data-glyph="蛸"><span class="lvl">Lv 44</span><img src="assets/img/monsters/dark-octofem.png" alt="Dark Octofem" loading="lazy"></div>
+          <div class="card-body" style="display: flex; flex-direction: column;">
+            <div class="badges"><span class="badge crimson">Threatening</span><span class="badge demon">Elite</span><span class="threat" role="img" aria-label="Threat 5 of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></div>
+            <h3>Dark Octofem <span class="version-pill" data-version="0.1.8"></span></h3>
+            <p class="muted">The Octofem's shadow, at home in the Kelp Hall and the Ink Pools. Never fight two at once if you can help it.</p>
+            <ul class="attacks"><li><b>Tentacle Lash</b>, a wide sweep that knocks you back</li><li><b>Whirlpool</b>, a swirl that throws everyone back</li><li><b>Ink Barrage</b>, several ink blobs on and around you</li></ul>
+            <div class="meta"><span><b>Found:</b> the Kelp Hall and the Ink Pools</span><span><b>Drops:</b> Octopus Ink, Sea Pearl, coins, crafting materials, gear</span></div>
+          </div>
+        </article>
+        <article class="card monster reveal" data-zone="locker" data-mode="threatening">
+          <div class="portrait" data-glyph="星"><span class="lvl">Lv 46</span><img src="assets/img/monsters/dark-star.png" alt="Dark Star" loading="lazy"></div>
+          <div class="card-body" style="display: flex; flex-direction: column;">
+            <div class="badges"><span class="badge crimson">Threatening</span><span class="badge demon">Elite</span><span class="threat" role="img" aria-label="Threat 5 of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></div>
+            <h3>Dark Star <span class="version-pill" data-version="0.1.8"></span></h3>
+            <p class="muted">A starfish with glowing red eyes that spins its arms like blades and leaps across the chamber at anyone who keeps their distance.</p>
+            <ul class="attacks"><li><b>Star Spin</b>, a whirl of arms all around it</li><li><b>Star Leap</b>, a jump onto a far-away target</li></ul>
+            <div class="meta"><span><b>Found:</b> the Ship Graveyard</span><span><b>Drops:</b> coins, crafting materials, gear</span></div>
           </div>
         </article>
       </div>

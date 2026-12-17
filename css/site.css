@@ -560,7 +560,7 @@ kbd {
 .chip[aria-pressed="true"] { background: var(--gold); border-color: var(--gold); color: #1c1405; }
 .monster-grid { display: grid; gap: 20px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr)); }
 .monster { --accent: rgba(216, 178, 94, 0.6); }
-.monster[data-zone="rift"] { --accent: var(--demon); --accent-soft: rgba(176, 103, 255, 0.3); }
+.monster[data-zone="rift"], .monster[data-zone="locker"] { --accent: var(--demon); --accent-soft: rgba(176, 103, 255, 0.3); }
 .monster .portrait {
   position: relative; aspect-ratio: 1; display: grid; place-items: center;
   background:
@@ -569,6 +569,7 @@ kbd {
   border-bottom: 1px solid var(--line);
 }
 .monster[data-zone="rift"] .portrait { background: radial-gradient(closest-side, rgba(176, 103, 255, 0.28), transparent), linear-gradient(160deg, #1d0f3a, var(--ink)); }
+.monster[data-zone="locker"] .portrait { background: radial-gradient(closest-side, rgba(70, 220, 200, 0.22), transparent), linear-gradient(160deg, #0b2a2a, var(--ink)); }
 .monster .portrait img { width: 86%; height: 86%; object-fit: contain; filter: drop-shadow(0 10px 14px rgba(0, 0, 0, 0.6)); }
 .monster .portrait::before {
   content: attr(data-glyph); position: absolute; inset: 0; display: grid; place-items: center;
@@ -804,6 +805,7 @@ kbd {
 .version-pill::before { content: attr(data-version); }
 html[data-upcoming="0.1.6"] .version-pill[data-version="0.1.6"] { display: inline-flex; }
 html[data-upcoming="0.1.7"] .version-pill[data-version="0.1.7"] { display: inline-flex; }
+html[data-upcoming="0.1.8"] .version-pill[data-version="0.1.8"] { display: inline-flex; }
 .node .version-pill { position: absolute; top: -8px; left: calc(50% + 12px); margin: 0; padding: 0 6px; font-size: 0.62rem; }
 
 /* ---------- News ---------- */
