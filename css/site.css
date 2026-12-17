@@ -96,7 +96,7 @@ strong { color: #fff; }
 }
 .site-header .container { display: flex; align-items: center; justify-content: space-between; height: 100%; gap: 16px; }
 .brand { display: flex; align-items: center; flex-shrink: 0; }
-.brand img { height: 42px; width: auto; }
+.brand img { height: 52px; width: auto; }
 .nav { display: flex; align-items: center; gap: 4px; }
 .nav a {
   position: relative;
@@ -188,7 +188,7 @@ strong { color: #fff; }
 }
 .hero canvas { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; }
 .hero-content { padding: 80px 0 100px; max-width: 640px; }
-.hero-logo { width: min(460px, 86%); margin: 0 0 18px -10px; filter: drop-shadow(0 6px 30px rgba(120, 160, 255, 0.35)); }
+.hero-logo { width: min(620px, 94%); margin: 0 0 18px -10px; filter: drop-shadow(0 6px 30px rgba(120, 160, 255, 0.35)); }
 .hero-tagline {
   font-family: var(--font-display); font-size: clamp(1.25rem, 2.6vw, 1.8rem);
   color: var(--gold-hi); letter-spacing: 0.06em; margin-bottom: 0.6em;
@@ -755,7 +755,7 @@ kbd {
 /* ---------- Footer ---------- */
 .site-footer { border-top: 1px solid rgba(216, 178, 94, 0.3); background: #04060f; padding: 46px 0 30px; font-size: 0.9rem; color: var(--muted); }
 .footer-grid { display: grid; grid-template-columns: 1.4fr repeat(2, 1fr); gap: 30px; }
-.footer-grid img { height: 46px; width: auto; margin-bottom: 12px; }
+.footer-grid img { height: 60px; width: auto; margin-bottom: 12px; }
 .footer-grid h4 { font-size: 0.78rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); }
 .footer-grid ul { list-style: none; padding: 0; margin: 0; }
 .footer-grid a { color: var(--muted); }
@@ -821,6 +821,8 @@ html[data-upcoming="0.1.7"] .version-pill[data-version="0.1.7"] { display: inlin
 .news-meta .tag { font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gold-hi); }
 .news-empty { text-align: center; color: var(--muted); }
 .news-empty h3 { color: #fff; }
+.news-list:has(.news-card) > .news-empty { display: none; }
+.news-list > .news-empty { grid-column: 1 / -1; }
 .crumbs { display: flex; flex-wrap: wrap; gap: 4px 10px; margin: 0 0 12px; padding: 0; list-style: none; font-size: 0.85rem; color: var(--muted); }
 .crumbs li + li { margin-top: 0; }
 .crumbs li + li::before { content: "/"; margin-right: 10px; color: var(--dim); }
@@ -830,6 +832,12 @@ html[data-upcoming="0.1.7"] .version-pill[data-version="0.1.7"] { display: inlin
 .article h2 { font-size: clamp(1.3rem, 2.4vw, 1.7rem); margin: 34px 0 12px; }
 .article h2:first-child { margin-top: 0; }
 .article-end { margin-top: 34px; padding-top: 20px; border-top: 1px solid var(--line); }
+/* The Rift Herald (written by Server/news-desk) */
+.edition section + section { margin-top: 40px; padding-top: 28px; border-top: 1px solid var(--line); }
+.edition-front h2 { font-size: clamp(1.6rem, 3.4vw, 2.3rem); }
+.edition .eyebrow { margin-bottom: 6px; }
+.edition-dek { font-size: 1.08rem; color: var(--text); font-style: italic; }
+.edition-column ul { padding-left: 1.2em; }
 
 /* ---------- Lightbox ---------- */
 .lightbox {
